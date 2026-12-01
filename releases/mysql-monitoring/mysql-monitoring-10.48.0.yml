@@ -1,0 +1,46 @@
+name: mysql-monitoring
+version: 10.48.0
+commit_hash: bb5eded6
+uncommitted_changes: false
+jobs:
+- name: mysql-diag
+  version: 509ab8c4794bd6842fbb472bb4f173cfd6a45e9c234686ee499908652cebd1b5
+  fingerprint: 509ab8c4794bd6842fbb472bb4f173cfd6a45e9c234686ee499908652cebd1b5
+  sha1: sha256:105221483c777790cf947441cf638cc6548dd812d7a2cdd9fd9c3fd3100f7c46
+  packages:
+  - mysql-diag
+- name: mysql-diag-agent
+  version: 701b46f98f7cedabb1e4bf4b28031923fe017515cdd9b1b2a585a4de60e1fb9f
+  fingerprint: 701b46f98f7cedabb1e4bf4b28031923fe017515cdd9b1b2a585a4de60e1fb9f
+  sha1: sha256:d17ad3d5246a1cdf1f8eed9c5112748ea36e520766b8a00600faef67975a31c6
+  packages:
+  - mysql-diag
+- name: mysql-metrics
+  version: 9af30a57f1cf56938b25888c9b0fcdb393fa291ed1cc662dc95ba2913ae7cb6f
+  fingerprint: 9af30a57f1cf56938b25888c9b0fcdb393fa291ed1cc662dc95ba2913ae7cb6f
+  sha1: sha256:6ffbcccad57be387222837a907d9041c9d44e45394405a965e1dcb6c6c97a1da
+  packages:
+  - mysql-metrics
+packages:
+- name: golang-1-linux
+  version: 0bfb0224be90b70e2a6bdc7f355dc65ef1734d6813a9686e7fa63e4c2e4ee21b
+  fingerprint: 0bfb0224be90b70e2a6bdc7f355dc65ef1734d6813a9686e7fa63e4c2e4ee21b
+  sha1: sha256:ef607af21e7f3379ff1c0a8651195479974ff2e51d5f39ac14a3a5a3edda851c
+  dependencies: []
+- name: mysql-diag
+  version: 5c49f4fd8ff0d0d3ae0901667e042bf5dbba3a20567f78332449f5273f99396d
+  fingerprint: 5c49f4fd8ff0d0d3ae0901667e042bf5dbba3a20567f78332449f5273f99396d
+  sha1: sha256:62ffc1403522ffc7541f559bfea0a91628f9776a99e3903e3a7cd1e70dd271ff
+  dependencies:
+  - golang-1-linux
+- name: mysql-metrics
+  version: d8235a0281f450fe7d26de82233c623145f324bd758bce645d6ab80e6313cb0f
+  fingerprint: d8235a0281f450fe7d26de82233c623145f324bd758bce645d6ab80e6313cb0f
+  sha1: sha256:dd836f824234cd8cd387cfae9b2c0654246369dcbb4aa6898234b6e1e3998d2c
+  dependencies:
+  - golang-1-linux
+license:
+  version: 3aadce127741a6d3b0f03182ae9acccc9fa1b40f09da6bd7882a2b2578531c41
+  fingerprint: 3aadce127741a6d3b0f03182ae9acccc9fa1b40f09da6bd7882a2b2578531c41
+  sha1: sha256:d7682fdae2066999c48f0e2f4387633c98fc8f86958b7f8b7d81f0c8edba7415
+no_compression: false
