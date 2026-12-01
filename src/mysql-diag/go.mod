@@ -3,11 +3,11 @@ module github.com/cloudfoundry/mysql-diag
 go 1.27.3
 
 require (
-	code.cloudfoundry.org/bytefmt v0.99.0
-	code.cloudfoundry.org/tlsconfig v0.73.0
+	code.cloudfoundry.org/bytefmt v0.100.0
+	code.cloudfoundry.org/tlsconfig v0.74.0
 	github.com/DATA-DOG/go-sqlmock v1.5.2
 	github.com/fatih/color v1.19.0
-	github.com/go-sql-driver/mysql v1.10.2
+	github.com/go-sql-driver/mysql v1.11.0
 	github.com/olekukonko/tablewriter v1.1.3
 	github.com/onsi/ginkgo/v2 v2.34.0
 	github.com/onsi/gomega v1.44.0
